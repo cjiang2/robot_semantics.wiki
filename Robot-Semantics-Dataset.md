@@ -12,14 +12,14 @@ There are 94 human videos - 42,681 images in total.
 ![](https://github.com/zonetrooper32/robot_semantics/blob/main/images/rs_wiki/robot_rgb.gif)
 ![](https://github.com/zonetrooper32/robot_semantics/blob/main/images/rs_wiki/robot_d.gif)
 
-There are  46 WAM robot videos - 69,368 images in total. 
+There are 46 WAM robot videos - 69,368 images in total. 
 
 ## Download
-We currently provide a compressed set of extracted image frames. All images are extracted directly from our recorded Intel RealSense bagfiles. Download list:
+We currently provide a compressed set of extracted image frames. All images are extracted directly from our recorded Intel RealSense bagfiles. Download list **(Make sure you have enough storage!)**:
 
-- Raw uncompressed rsbag files(Make sure you have enough disk storage!): [Here](https://drive.google.com/drive/folders/1aU5ie7HRhuSKQuz43kF1FlFX4--JSIkc?usp=sharing)
+- **Raw uncompressed rsbag files:** [Here](https://drive.google.com/drive/folders/1aU5ie7HRhuSKQuz43kF1FlFX4--JSIkc?usp=sharing)
 
-- Annotations: [Here](https://drive.google.com/drive/folders/1YL0m0IJmDpXmE5sS8ginuLAosevDGNm_?usp=sharing)
+- **Annotations:** [Here](https://drive.google.com/drive/folders/1YL0m0IJmDpXmE5sS8ginuLAosevDGNm_?usp=sharing)
 
 3 types of annotations are available: 
 - Action: Actions performed during the time interval is recorded.
