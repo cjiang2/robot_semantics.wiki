@@ -17,7 +17,7 @@ There are  46 WAM robot videos - 69,368 images in total.
 ## Download
 We currently provide a compressed set of extracted image frames. All images are extracted directly from our recorded Intel RealSense bagfiles. Download list:
 
-- Raw uncompressed rsbag files: [Here](https://drive.google.com/drive/folders/1aU5ie7HRhuSKQuz43kF1FlFX4--JSIkc?usp=sharing)
+- Raw uncompressed rsbag files(Make sure you have enough disk storage!): [Here](https://drive.google.com/drive/folders/1aU5ie7HRhuSKQuz43kF1FlFX4--JSIkc?usp=sharing)
 
 - Annotations: [Here](https://drive.google.com/drive/folders/1YL0m0IJmDpXmE5sS8ginuLAosevDGNm_?usp=sharing)
 
