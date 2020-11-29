@@ -17,11 +17,13 @@ There are 46 WAM robot videos - 69,368 images in total.
 ## Download
 We currently provide a compressed set of extracted image frames. All images are extracted directly from our recorded Intel RealSense bagfiles. Download list **(Make sure you have enough storage!)**:
 
-- **Raw uncompressed rsbag files:** [Here](https://drive.google.com/drive/folders/1aU5ie7HRhuSKQuz43kF1FlFX4--JSIkc?usp=sharing)
+- **Raw 720p uncompressed rsbag files:** [Here](https://drive.google.com/drive/folders/1aU5ie7HRhuSKQuz43kF1FlFX4--JSIkc?usp=sharing)
 
 - **Annotations:** [Here](https://drive.google.com/drive/folders/1YL0m0IJmDpXmE5sS8ginuLAosevDGNm_?usp=sharing)
 
 Use [bag2image script](https://github.com/zonetrooper32/robot_semantics/blob/main/datasets/bag2image.py) to extract raw RGB and depth frames from the bagfiles. Make sure you have pyrealsense2 installed.
+
+Additionally, we provided pre-extracted and downsized (224*224) dataset: [Here](https://drive.google.com/file/d/1uGfQ6V3AVpsZ_7gcJNSteshzYsbV-haW/view?usp=sharing)
 
 3 types of annotations are available: 
 - Action: Actions performed during the time interval is recorded.
