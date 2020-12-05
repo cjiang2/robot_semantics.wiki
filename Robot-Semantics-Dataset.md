@@ -23,7 +23,7 @@ We currently provide a compressed set of extracted image frames. All images are 
 
 Use [bag2image script](https://github.com/zonetrooper32/robot_semantics/blob/main/datasets/bag2image.py) to extract raw RGB and depth frames from the bagfiles. Make sure you have pyrealsense2 installed.
 
-Additionally, we provided **pre-extracted and downsized (224*224) dataset**: [Here](https://drive.google.com/file/d/1uGfQ6V3AVpsZ_7gcJNSteshzYsbV-haW/view?usp=sharing)
+Additionally, we provided **pre-extracted and downsized (224*224) dataset**: [Here](https://drive.google.com/file/d/123DJbYEDsdmRS7VIv22WE51RokKLjybG/view?usp=sharing)
 
 3 types of annotations are available: 
 - Action: Actions performed during the time interval is recorded.
