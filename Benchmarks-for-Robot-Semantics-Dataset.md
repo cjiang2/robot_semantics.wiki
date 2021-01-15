@@ -24,8 +24,8 @@ The codebase of the model has been more refined compared to the ones initially u
 
 We update and keep track of the latest scores for all the models experimented in the paper here. The best model is recorded with 5-runs of experiments. If you wish to compare against our results, please ***cite the original paper, but use the scores below instead of the ones currently in the paper***:
 
-| Model | Backbone | Annotation | BLEU-1 | BLEU-2 | BLEU-3 | BLEU-4 | METEOR | ROUGE_L | CIDEr |
-|:-----:|:--------:|:----------:|:------:|:------:|:------:|:------:|:------:|:-------:|:-----:|
+| Model | Backbone | Annotation | BLEU1 | BLEU2 | BLEU3 | BLEU4 | METEOR | ROUGE_L | CIDEr |
+|:-----:|:--------:|:----------:|:-----:|:-----:|:-----:|:-----:|:------:|:-------:|:-----:|
 | [attn-seq2seq-concat-256]() | ResNet50 | V1 |0.xxx  | 0.xxx  | 0.xxx  | 0.xxx  | 0.xxx  |  0.xxx  | x.xxx |
 
 If you wish to submit your pretrained models and your own scores, feel free to [open an issue](https://github.com/zonetrooper32/robot_semantics/issues/new/choose) to let me know.
