@@ -26,6 +26,6 @@ We update and keep track of the latest scores for all the models experimented in
 
 | Model | Backbone | Annotation | BLEU1 | BLEU2 | BLEU3 | BLEU4 | METEOR | ROUGE_L | CIDEr |
 |:-----:|:--------:|:----------:|:-----:|:-----:|:-----:|:-----:|:------:|:-------:|:-----:|
-| [attn-seq2seq-concat-256]() | ResNet50 | V1 |0.xxx  | 0.xxx  | 0.xxx  | 0.xxx  | 0.xxx  |  0.xxx  | x.xxx |
+| [attn-seq2seq-cat-256](https://drive.google.com/file/d/1ylX8W5a3lDuX7X7f9fK-7MKf2RjLEZ0Y/view?usp=sharing) | ResNet50 | V1 | 0.757 | 0.670 | 0.602  | 0.567  | 0.500  |  0.807  | 4.044 |
 
 If you wish to submit your pretrained models and your own scores, feel free to [open an issue](https://github.com/zonetrooper32/robot_semantics/issues/new/choose) to let me know.
