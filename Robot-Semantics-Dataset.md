@@ -31,7 +31,7 @@ Additionally, we provided **pre-extracted and downsized (224*224) dataset**: [He
 We also provide 43 [waypoint trajectories](https://1drv.ms/u/s!AlPXmYPNRMsudziRQFmOkrr7rsQ?e=ECe3tq) and [ROS pose data](https://1drv.ms/u/s!AlPXmYPNRMsueFzTL8fpsu1J3ss?e=xD1ISF) directly from our Barrett RobotArm. 
 
 ## Note
-To compare your model performance against the ones in the paper, refer to [Benchmark](https://github.com/zonetrooper32/robot_semantics/wiki/Benchmark-for-Robot-Semantics-Dataset) page.
+To compare your model performance against the ones in the paper, refer to [Benchmark](https://github.com/zonetrooper32/robot_semantics/wiki/Benchmark-for-RS-RGBD-Dataset) page.
 
 Please cite our work should you find our dataset helpful for your research:
 ```
