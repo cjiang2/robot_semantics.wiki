@@ -25,6 +25,7 @@ We update the latest scores for all the models experimented in the paper here, u
 | Model | Backbone | Annotation | BLEU1 | BLEU2 | BLEU3 | BLEU4 | METEOR | ROUGE_L | CIDEr |
 |:-----:|:--------:|:----------:|:-----:|:-----:|:-----:|:-----:|:------:|:-------:|:-----:|
 | [attn-seq2seq-cat-256](https://drive.google.com/file/d/1ylX8W5a3lDuX7X7f9fK-7MKf2RjLEZ0Y/view?usp=sharing) | ResNet50 | V1 | 0.757 | 0.670 | 0.602  | 0.567  | 0.500  |  0.807  | 4.044 |
+| [EDNet-256](https://drive.google.com/file/d/1DAp_udasolrdsZzYeHcyUlTjv5ckQhZH/view?usp=sharing) | ResNet50 | V1 | 0.761 | 0.666 | 0.599  | 0.559  | 0.469  |  0.784  | 3.897 |
 
 Make sure to match model against the correct branches of our repos.
 
